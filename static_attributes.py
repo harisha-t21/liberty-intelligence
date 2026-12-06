@@ -384,7 +384,6 @@ def render_static(store, attributes, keys, question="", first_source=1):
             })
 
         cite = _cite(first, len(macro["sources"]))
-        files = len(macro["sources"])
 
         block = []
 
@@ -508,17 +507,6 @@ def render_static(store, attributes, keys, question="", first_source=1):
         label = key.replace("x", "×", 1)
         lines.append(f"**{label} SRAM macro**")
         lines.extend(block)
-
-        if all(
-            store.value(key, a).consistent
-            for a in store.macros[key]["attributes"]
-        ):
-            lines.append(
-                f"These are fixed properties of the macro: they are "
-                f"identical in all {files} characterization files, so no "
-                "process corner, temperature or voltage is needed."
-            )
-
         lines.append("")
 
     # Short comparison when exactly two macros were asked for.
