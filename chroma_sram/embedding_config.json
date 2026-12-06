@@ -1,0 +1,7 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "normalize_embeddings": true,
+  "distance_metric": "cosine",
+  "max_tokens": 256,
+  "collection_name": "gf180_sram"
+}

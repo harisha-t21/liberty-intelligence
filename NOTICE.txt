@@ -1,0 +1,23 @@
+﻿Liberty Intelligence - Third-Party Data Attribution
+
+Original dataset: GF180MCU Open Source PDK
+Copyright 2022 GlobalFoundries PDK Authors
+Licence: Apache License 2.0
+
+Source:
+https://github.com/google/gf180mcu-pdk
+
+Modifications:
+The original SRAM Liberty characterization files have been
+parsed, transformed into structured JSON, segmented into
+semantic chunks, and indexed using vector embeddings.
+
+Derived dataset:
+rag_json/all_chunks.jsonl
+chroma_sram/
+
+Liberty Intelligence is an independent educational project
+and is not an official GlobalFoundries product.
+
+See GF180MCU-LICENSE.txt and GF180MCU-AUTHORS.txt
+for the original licence and attribution.
