@@ -36,6 +36,7 @@ This project transforms raw Liberty files into structured, searchable knowledge 
 - Cross-configuration comparisons
 - Source-grounded answer generation
 - Query clarification and unavailable-data handling
+- Attribute-aware clarification: fixed properties (area, memory organization, address width, pins) are answered without asking for process, voltage or temperature; only condition-dependent values (timing, power) ask for the conditions that are still missing
 - Interactive Streamlit interface
 
 ## System Architecture
@@ -106,6 +107,10 @@ liberty-intelligence/
 ├── retriever.py
 ├── rag_chain.py
 ├── rag_graph.py
+├── attribute_registry.py
+├── static_attributes.py
+├── query_planner.py
+├── test_attribute_routing.py
 ├── rag_json/
 ├── chroma_sram/
 ├── .streamlit/
