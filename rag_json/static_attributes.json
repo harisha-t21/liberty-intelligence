@@ -1,0 +1,2018 @@
+{
+  "schema_version": 1,
+  "generated_from": "all_chunks.jsonl",
+  "macros": {
+    "64x8": {
+      "words": 64,
+      "bits_per_word": 8,
+      "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+      "sources": [
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 1.8,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 3.3,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00::cell_overview::gf180mcu_fd_ip_sram__sram64x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 5.0,
+            "cell": "gf180mcu_fd_ip_sram__sram64x8m8wm1",
+            "sram_words": 64,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        }
+      ],
+      "conditions": [
+        [
+          "ff",
+          -40.0,
+          1.98
+        ],
+        [
+          "ff",
+          -40.0,
+          3.6
+        ],
+        [
+          "ff",
+          -40.0,
+          5.5
+        ],
+        [
+          "ff",
+          125.0,
+          1.98
+        ],
+        [
+          "ff",
+          125.0,
+          3.6
+        ],
+        [
+          "ff",
+          125.0,
+          5.5
+        ],
+        [
+          "ss",
+          -40.0,
+          1.62
+        ],
+        [
+          "ss",
+          -40.0,
+          3.0
+        ],
+        [
+          "ss",
+          -40.0,
+          4.5
+        ],
+        [
+          "ss",
+          125.0,
+          1.62
+        ],
+        [
+          "ss",
+          125.0,
+          3.0
+        ],
+        [
+          "ss",
+          125.0,
+          4.5
+        ],
+        [
+          "tt",
+          25.0,
+          1.8
+        ],
+        [
+          "tt",
+          25.0,
+          3.3
+        ],
+        [
+          "tt",
+          25.0,
+          5.0
+        ]
+      ],
+      "attributes": {
+        "area": {
+          "values": {
+            "100571.56": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "100571.56": "100,571.56"
+          }
+        },
+        "words": {
+          "values": {
+            "64": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "64": "64"
+          }
+        },
+        "bits_per_word": {
+          "values": {
+            "8": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "8": "8"
+          }
+        },
+        "address_bits": {
+          "values": {
+            "6": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "6": "6"
+          }
+        },
+        "memory_type": {
+          "values": {
+            "ram": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "ram": "ram"
+          }
+        },
+        "input_pins": {
+          "values": {
+            "CLK, CEN, GWEN, WEN[7:0], A[5:0], D[7:0]": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "CLK, CEN, GWEN, WEN[7:0], A[5:0], D[7:0]": "CLK, CEN, GWEN, WEN[7:0], A[5:0], D[7:0]"
+          }
+        },
+        "output_pins": {
+          "values": {
+            "Q[7:0]": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "Q[7:0]": "Q[7:0]"
+          }
+        },
+        "power_pins": {
+          "values": {
+            "VDD (primary_power), VSS (primary_ground)": [
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "VDD (primary_power), VSS (primary_ground)": "VDD (primary_power), VSS (primary_ground)"
+          }
+        }
+      }
+    },
+    "128x8": {
+      "words": 128,
+      "bits_per_word": 8,
+      "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+      "sources": [
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 1.8,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 3.3,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00::cell_overview::gf180mcu_fd_ip_sram__sram128x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 5.0,
+            "cell": "gf180mcu_fd_ip_sram__sram128x8m8wm1",
+            "sram_words": 128,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        }
+      ],
+      "conditions": [
+        [
+          "ff",
+          -40.0,
+          1.98
+        ],
+        [
+          "ff",
+          -40.0,
+          3.6
+        ],
+        [
+          "ff",
+          -40.0,
+          5.5
+        ],
+        [
+          "ff",
+          125.0,
+          1.98
+        ],
+        [
+          "ff",
+          125.0,
+          3.6
+        ],
+        [
+          "ff",
+          125.0,
+          5.5
+        ],
+        [
+          "ss",
+          -40.0,
+          1.62
+        ],
+        [
+          "ss",
+          -40.0,
+          3.0
+        ],
+        [
+          "ss",
+          -40.0,
+          4.5
+        ],
+        [
+          "ss",
+          125.0,
+          1.62
+        ],
+        [
+          "ss",
+          125.0,
+          3.0
+        ],
+        [
+          "ss",
+          125.0,
+          4.5
+        ],
+        [
+          "tt",
+          25.0,
+          1.8
+        ],
+        [
+          "tt",
+          25.0,
+          3.3
+        ],
+        [
+          "tt",
+          25.0,
+          5.0
+        ]
+      ],
+      "attributes": {
+        "area": {
+          "values": {
+            "116118.52": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "116118.52": "116,118.52"
+          }
+        },
+        "words": {
+          "values": {
+            "128": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "128": "128"
+          }
+        },
+        "bits_per_word": {
+          "values": {
+            "8": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "8": "8"
+          }
+        },
+        "address_bits": {
+          "values": {
+            "7": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "7": "7"
+          }
+        },
+        "memory_type": {
+          "values": {
+            "ram": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "ram": "ram"
+          }
+        },
+        "input_pins": {
+          "values": {
+            "CLK, CEN, GWEN, WEN[7:0], A[6:0], D[7:0]": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "CLK, CEN, GWEN, WEN[7:0], A[6:0], D[7:0]": "CLK, CEN, GWEN, WEN[7:0], A[6:0], D[7:0]"
+          }
+        },
+        "output_pins": {
+          "values": {
+            "Q[7:0]": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "Q[7:0]": "Q[7:0]"
+          }
+        },
+        "power_pins": {
+          "values": {
+            "VDD (primary_power), VSS (primary_ground)": [
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "VDD (primary_power), VSS (primary_ground)": "VDD (primary_power), VSS (primary_ground)"
+          }
+        }
+      }
+    },
+    "256x8": {
+      "words": 256,
+      "bits_per_word": 8,
+      "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+      "sources": [
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 1.8,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 3.3,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00::cell_overview::gf180mcu_fd_ip_sram__sram256x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 5.0,
+            "cell": "gf180mcu_fd_ip_sram__sram256x8m8wm1",
+            "sram_words": 256,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        }
+      ],
+      "conditions": [
+        [
+          "ff",
+          -40.0,
+          1.98
+        ],
+        [
+          "ff",
+          -40.0,
+          3.6
+        ],
+        [
+          "ff",
+          -40.0,
+          5.5
+        ],
+        [
+          "ff",
+          125.0,
+          1.98
+        ],
+        [
+          "ff",
+          125.0,
+          3.6
+        ],
+        [
+          "ff",
+          125.0,
+          5.5
+        ],
+        [
+          "ss",
+          -40.0,
+          1.62
+        ],
+        [
+          "ss",
+          -40.0,
+          3.0
+        ],
+        [
+          "ss",
+          -40.0,
+          4.5
+        ],
+        [
+          "ss",
+          125.0,
+          1.62
+        ],
+        [
+          "ss",
+          125.0,
+          3.0
+        ],
+        [
+          "ss",
+          125.0,
+          4.5
+        ],
+        [
+          "tt",
+          25.0,
+          1.8
+        ],
+        [
+          "tt",
+          25.0,
+          3.3
+        ],
+        [
+          "tt",
+          25.0,
+          5.0
+        ]
+      ],
+      "attributes": {
+        "area": {
+          "values": {
+            "147212.44": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "147212.44": "147,212.44"
+          }
+        },
+        "words": {
+          "values": {
+            "256": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "256": "256"
+          }
+        },
+        "bits_per_word": {
+          "values": {
+            "8": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "8": "8"
+          }
+        },
+        "address_bits": {
+          "values": {
+            "8": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "8": "8"
+          }
+        },
+        "memory_type": {
+          "values": {
+            "ram": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "ram": "ram"
+          }
+        },
+        "input_pins": {
+          "values": {
+            "CLK, CEN, GWEN, WEN[7:0], A[7:0], D[7:0]": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "CLK, CEN, GWEN, WEN[7:0], A[7:0], D[7:0]": "CLK, CEN, GWEN, WEN[7:0], A[7:0], D[7:0]"
+          }
+        },
+        "output_pins": {
+          "values": {
+            "Q[7:0]": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "Q[7:0]": "Q[7:0]"
+          }
+        },
+        "power_pins": {
+          "values": {
+            "VDD (primary_power), VSS (primary_ground)": [
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "VDD (primary_power), VSS (primary_ground)": "VDD (primary_power), VSS (primary_ground)"
+          }
+        }
+      }
+    },
+    "512x8": {
+      "words": 512,
+      "bits_per_word": 8,
+      "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+      "sources": [
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50",
+            "process_corner": "ff",
+            "temperature_c": 125.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 1.98,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 3.6,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50",
+            "process_corner": "ff",
+            "temperature_c": -40.0,
+            "voltage_v": 5.5,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50",
+            "process_corner": "ss",
+            "temperature_c": 125.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 1.62,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 3.0,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50",
+            "process_corner": "ss",
+            "temperature_c": -40.0,
+            "voltage_v": 4.5,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 1.8,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 3.3,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        },
+        {
+          "chunk_id": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00::cell_overview::gf180mcu_fd_ip_sram__sram512x8m8wm1",
+          "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib",
+          "metadata": {
+            "source_file": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib",
+            "library": "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00",
+            "process_corner": "tt",
+            "temperature_c": 25.0,
+            "voltage_v": 5.0,
+            "cell": "gf180mcu_fd_ip_sram__sram512x8m8wm1",
+            "sram_words": 512,
+            "sram_bits_per_word": 8,
+            "chunk_type": "cell_overview"
+          }
+        }
+      ],
+      "conditions": [
+        [
+          "ff",
+          -40.0,
+          1.98
+        ],
+        [
+          "ff",
+          -40.0,
+          3.6
+        ],
+        [
+          "ff",
+          -40.0,
+          5.5
+        ],
+        [
+          "ff",
+          125.0,
+          1.98
+        ],
+        [
+          "ff",
+          125.0,
+          3.6
+        ],
+        [
+          "ff",
+          125.0,
+          5.5
+        ],
+        [
+          "ss",
+          -40.0,
+          1.62
+        ],
+        [
+          "ss",
+          -40.0,
+          3.0
+        ],
+        [
+          "ss",
+          -40.0,
+          4.5
+        ],
+        [
+          "ss",
+          125.0,
+          1.62
+        ],
+        [
+          "ss",
+          125.0,
+          3.0
+        ],
+        [
+          "ss",
+          125.0,
+          4.5
+        ],
+        [
+          "tt",
+          25.0,
+          1.8
+        ],
+        [
+          "tt",
+          25.0,
+          3.3
+        ],
+        [
+          "tt",
+          25.0,
+          5.0
+        ]
+      ],
+      "attributes": {
+        "area": {
+          "values": {
+            "209400.28": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "209400.28": "209,400.28"
+          }
+        },
+        "words": {
+          "values": {
+            "512": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "512": "512"
+          }
+        },
+        "bits_per_word": {
+          "values": {
+            "8": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "8": "8"
+          }
+        },
+        "address_bits": {
+          "values": {
+            "9": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "9": "9"
+          }
+        },
+        "memory_type": {
+          "values": {
+            "ram": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "ram": "ram"
+          }
+        },
+        "input_pins": {
+          "values": {
+            "CLK, CEN, GWEN, WEN[7:0], A[8:0], D[7:0]": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "CLK, CEN, GWEN, WEN[7:0], A[8:0], D[7:0]": "CLK, CEN, GWEN, WEN[7:0], A[8:0], D[7:0]"
+          }
+        },
+        "output_pins": {
+          "values": {
+            "Q[7:0]": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "Q[7:0]": "Q[7:0]"
+          }
+        },
+        "power_pins": {
+          "values": {
+            "VDD (primary_power), VSS (primary_ground)": [
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib",
+              "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib"
+            ]
+          },
+          "display": {
+            "VDD (primary_power), VSS (primary_ground)": "VDD (primary_power), VSS (primary_ground)"
+          }
+        }
+      }
+    }
+  }
+}
