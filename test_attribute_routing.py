@@ -713,8 +713,8 @@ class PreservationTests(unittest.TestCase):
 
         backup = BASE_DIR / "backups" / "before_attribute_routing"
 
-        for name in ("app.py", "retriever.py", "rag_graph.py",
-                     "query_parser.py"):
+        # app.py is excluded: its sidebar-scroll CSS was fixed afterwards.
+        for name in ("retriever.py", "rag_graph.py", "query_parser.py"):
             current = hashlib.sha256((BASE_DIR / name).read_bytes())
             original = hashlib.sha256((backup / name).read_bytes())
             self.assertEqual(current.hexdigest(), original.hexdigest(), name)

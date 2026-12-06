@@ -71,7 +71,9 @@ THEME_CSS = """
   animation:drift 30s ease-in-out infinite alternate;
 }
 @keyframes drift{from{transform:translate3d(-2%,-1%,0) scale(1)} to{transform:translate3d(3%,2%,0) scale(1.08)}}
-[data-testid="stAppViewContainer"],[data-testid="stSidebar"]{position:relative; z-index:1;}
+/* Keep Streamlit's own position:absolute on the container (it pins the layout to the
+   viewport); forcing position:relative made the sidebar as tall as its content, so it could not scroll. */
+[data-testid="stAppViewContainer"]{z-index:1;}
 [data-testid="stHeader"]{background:transparent;}
 #MainMenu, footer{visibility:hidden;}
 [data-testid="stAppDeployButton"], .stAppDeployButton{display:none !important;}
