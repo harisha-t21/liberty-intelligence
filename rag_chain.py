@@ -13,6 +13,7 @@ from query_parser import QueryParser
 from retriever import SRAMRetriever
 from static_attributes import StaticStore, render_static
 from query_planner import QueryPlanner, DynamicCheck, LABELS
+from liberty_units import LibertyUnits
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -85,6 +86,14 @@ RULES:
 
 14. Use clear, professional engineering language.
 
+15. Every record carries its units: "units" (the units declared
+    in the library header, the cell area unit and the internal
+    power unit) and, for every table, "unit", "index_1_unit" and
+    "index_2_unit". State every value with exactly these units.
+    Never say a unit is unavailable when one is supplied, and
+    never replace it with a unit from memory. If a unit field is
+    null, say that the unit is not declared in the Liberty data.
+
 ANSWER FORMAT:
 
 - Direct answer
@@ -108,6 +117,7 @@ class LibertyRAG:
         self.parser = QueryParser()
         self.retriever = SRAMRetriever()
         self.planner = QueryPlanner(StaticStore.load())
+        self.units = LibertyUnits.load()
 
         self.llm = ChatGroq(
             model=MODEL_NAME,
@@ -139,6 +149,8 @@ Answer the question using only this context.
 
 
     def prepare_context(self, retrieval):
+
+        units = getattr(self, "units", None)
 
         context = []
         sources = []
@@ -173,6 +185,14 @@ Answer the question using only this context.
                         "max": table.get("max"),
                     }
 
+                    # Units inherited from the library header.
+                    if units is not None:
+                        summaries[name].update(
+                            units.table_units(
+                                metadata["source_file"], name, table
+                            )
+                        )
+
                 record = {
                     "source_id": source_id,
                     "comparison_group": group_number,
@@ -181,6 +201,9 @@ Answer the question using only this context.
                     "table_summaries": summaries,
                     "when": data.get("when"),
                 }
+
+                if units is not None:
+                    record["units"] = units.record_units(metadata)
 
                 context.append(record)
 
@@ -230,7 +253,9 @@ Answer the question using only this context.
             "pvt_required": (
                 bool(classification.dynamic)
                 and not classification.conceptual
+                and not classification.unit_question
             ),
+            "unit_question": classification.unit_question,
             "swept_conditions": sorted(classification.sweeps),
             **extra,
         }
@@ -308,6 +333,73 @@ Answer the question using only this context.
 
 
     # ------------------------------------------------------------------
+    # "What is the unit of ...?": answered from the library header
+    # ------------------------------------------------------------------
+
+    def _answer_units(self, question, classification):
+
+        routing = self._routing_info(classification)
+
+        keys = self.planner.macro_keys(classification)
+
+        text, files = self.units.render_units(
+            classification.subjects, keys
+        )
+
+        lookup = self.retriever.lookup
+        sources = []
+
+        for number, source_file in enumerate(files, 1):
+
+            chunk_id = source_file[:-len(".lib")] + "::library_overview::all"
+
+            sources.append({
+                "source_id": f"S{number}",
+                "chunk_id": chunk_id,
+                "source_file": source_file,
+                "metadata": lookup.get_chunk(chunk_id)["metadata"],
+            })
+
+        evidence = []
+
+        if sources:
+            chunk = lookup.get_chunk(sources[0]["chunk_id"])
+            evidence.append({
+                "chunk_id": sources[0]["chunk_id"],
+                "distance": None,
+                "text": chunk["text"],
+                "metadata": chunk["metadata"],
+                "data": chunk.get("data", {}),
+                "selected_table": None,
+            })
+
+        routing["macros"] = keys
+
+        return self._response(
+            "success",
+            question,
+            text,
+            {
+                "intent": "units",
+                "filters": {},
+                "comparison_targets": [],
+                "attribute_routing": routing,
+            },
+            sources,
+            {
+                "question": question,
+                "intent": "units",
+                "groups": [{
+                    "filters": {"chunk_type": "library_overview"},
+                    "chroma_filter": None,
+                    "candidate_count": len(sources),
+                    "results": evidence,
+                }],
+            },
+        )
+
+
+    # ------------------------------------------------------------------
     # PVT-independent questions: answered straight from the Liberty data
     # ------------------------------------------------------------------
 
@@ -339,6 +431,7 @@ Answer the question using only this context.
             classification.static,
             keys,
             question,
+            units=self.units,
         )
 
         routing["macros"] = keys
@@ -403,6 +496,7 @@ Answer the question using only this context.
                         classification.static,
                         keys,
                         question,
+                        units=self.units,
                     )
                     prefix = text + "\n\n"
 
@@ -563,6 +657,31 @@ Answer the question using only this context.
             "context": context,
         })
 
+        # The units behind the numbers come from the library header,
+        # not from the model: state them explicitly, with sources.
+
+        number = 0
+        records = []
+
+        for group in retrieval["groups"]:
+            for result in group["results"]:
+                number += 1
+                records.append({
+                    "source_id": f"S{number}",
+                    "metadata": result["metadata"],
+                    "data": result["data"],
+                })
+
+        wanted = (
+            None if classification is None
+            else {a.unit_kind for a in classification.dynamic}
+        )
+
+        footer = self.units.footer(records, wanted)
+
+        if footer:
+            response += "\n\n" + footer
+
         if classification is not None:
 
             # A sweep over conditions must not silently drop records.
@@ -596,6 +715,7 @@ Answer the question using only this context.
                         keys,
                         question,
                         first_source=len(sources) + 1,
+                        units=self.units,
                     )
 
                     response = text + "\n\n" + response
@@ -621,6 +741,12 @@ Answer the question using only this context.
 
         if classification.unsupported:
             return self._unsupported(question, classification)
+
+        # "What is the unit of ...?" is answered from the library
+        # header and never needs a corner, voltage or temperature.
+
+        if classification.unit_question:
+            return self._answer_units(question, classification)
 
         # Area, organization, pins ... do not depend on the corner,
         # voltage or temperature: answer them without asking.

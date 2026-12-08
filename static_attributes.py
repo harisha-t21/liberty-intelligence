@@ -353,12 +353,15 @@ def _discrepancy(label, key, value):
     )
 
 
-def render_static(store, attributes, keys, question="", first_source=1):
+def render_static(
+    store, attributes, keys, question="", first_source=1, units=None
+):
     """Answer PVT-independent attributes straight from the Liberty data.
 
     Returns (markdown, sources, discrepancies).  ``sources`` lists the
     cell_overview chunk of every characterization file that was compared,
-    numbered from ``first_source``.
+    numbered from ``first_source``.  ``units`` (a LibertyUnits) supplies
+    the verified area unit; without it the answer says no unit is stated.
     """
 
     wanted = {attribute.key for attribute in attributes}
@@ -369,6 +372,7 @@ def render_static(store, attributes, keys, question="", first_source=1):
     discrepancies = []
     capacities = {}
     areas = {}
+    area_unit_keys = []
 
     for key in keys:
 
@@ -410,11 +414,18 @@ def render_static(store, attributes, keys, question="", first_source=1):
             value = need("area", "cell area")
             if value:
                 areas[key] = float(value.canonical)
-                block.append(
-                    f"- **Cell area:** {value.shown} (as written in the "
-                    "Liberty file, which does not state an area unit) "
-                    f"{cite}"
-                )
+                unit = units.area_unit(key) if units else None
+                if unit:
+                    area_unit_keys.append(key)
+                    block.append(
+                        f"- **Cell area:** {value.shown} {unit} {cite}"
+                    )
+                else:
+                    block.append(
+                        f"- **Cell area:** {value.shown} (as written in "
+                        "the Liberty file, which does not state an area "
+                        f"unit) {cite}"
+                    )
 
         if "word_depth" in wanted:
             value = need("words", "word depth")
@@ -525,6 +536,9 @@ def render_static(store, attributes, keys, question="", first_source=1):
                         f"{ratio:.2f}× the {name} of {small}."
                     )
                     lines.append("")
+
+    if area_unit_keys:
+        lines.append(f"Area unit: {units.area_note_for(area_unit_keys)}")
 
     return "\n".join(lines).strip(), sources, discrepancies
 

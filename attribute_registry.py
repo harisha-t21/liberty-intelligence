@@ -25,6 +25,9 @@ class Attribute:
     # Generic phrases that only count when nothing more specific was found
     # (for example the bare word "pins").
     weak_patterns: tuple = ()
+    # Which unit the value is expressed in: "time", "capacitance",
+    # "leakage_power", "energy", "area", "bits", "words" or "" (none).
+    unit_kind: str = ""
     regexes: tuple = field(default=(), init=False, repr=False, compare=False)
     weak_regexes: tuple = field(default=(), init=False, repr=False, compare=False)
 
@@ -41,9 +44,22 @@ class Attribute:
 # has been matched is blanked out, so a later, more generic attribute cannot
 # match the same words again ("address width" is not also a "width").
 REGISTRY = (
+    # "What is the unit of ...?" -- units are declared once per library and
+    # never depend on the characterization condition.
+    Attribute(
+        "units", "units", False, "library_overview",
+        patterns=(
+            r"\b(what|which)( are| is)?( the)? units?\b",
+            r"\bunits? (of|for|used|does|do|is|are)\b",
+            r"\bin what units?\b",
+            r"\bunit of measure(ment)?\b",
+            r"\bmeasured in\b",
+        ),
+    ),
     # ---------------- PVT-independent (static) ----------------
     Attribute(
         "address_width", "address width", False, "cell_overview",
+        unit_kind="bits",
         patterns=(
             r"\baddress (bits?|width|bus|lines?|size|range)\b",
             r"\bnumber of address\b",
@@ -54,6 +70,7 @@ REGISTRY = (
     # Dynamic, but listed early so "pulse width" is not read as a data width.
     Attribute(
         "min_period", "minimum clock period / pulse width", True, "pin",
+        unit_kind="time",
         patterns=(
             r"\bmin(imum)? (clock )?(period|pulse width)\b",
             r"\bpulse width\b",
@@ -65,6 +82,7 @@ REGISTRY = (
     ),
     Attribute(
         "data_width", "data width", False, "cell_overview",
+        unit_kind="bits",
         patterns=(
             r"\bdata (width|bits?|bus|size)\b",
             r"\bword (width|size|length)\b",
@@ -77,6 +95,7 @@ REGISTRY = (
     ),
     Attribute(
         "word_depth", "word depth", False, "cell_overview",
+        unit_kind="words",
         patterns=(
             r"\b(word|memory|array) depth\b",
             r"\bdepth\b",
@@ -98,6 +117,7 @@ REGISTRY = (
     ),
     Attribute(
         "capacity", "storage capacity", False, "cell_overview",
+        unit_kind="bits",
         patterns=(
             r"\bcapacit(y|ies)\b",
             r"\bstorage\b",
@@ -114,6 +134,7 @@ REGISTRY = (
     ),
     Attribute(
         "area", "cell area", False, "cell_overview",
+        unit_kind="area",
         patterns=(
             r"\bareas?\b",
             r"\bcell sizes?\b",
@@ -149,18 +170,22 @@ REGISTRY = (
     # ---------------- PVT-dependent (characterization) ----------------
     Attribute(
         "setup", "setup time", True, "timing_arc",
+        unit_kind="time",
         patterns=(r"\bset ?up\b",),
     ),
     Attribute(
         "hold", "hold time", True, "timing_arc",
+        unit_kind="time",
         patterns=(r"\bhold\b",),
     ),
     Attribute(
         "constraint", "timing constraint", True, "timing_arc",
+        unit_kind="time",
         patterns=(r"\b(rise|fall) constraint\b", r"\bconstraints?\b"),
     ),
     Attribute(
         "delay", "propagation delay", True, "timing_arc",
+        unit_kind="time",
         patterns=(
             r"\bdelays?\b",
             r"\bclk to q\b",
@@ -173,6 +198,7 @@ REGISTRY = (
     ),
     Attribute(
         "transition", "transition time", True, "timing_arc",
+        unit_kind="time",
         patterns=(
             r"\btransitions?\b",
             r"\bslew\b",
@@ -181,6 +207,7 @@ REGISTRY = (
     ),
     Attribute(
         "leakage", "leakage power", True, "cell_overview",
+        unit_kind="leakage_power",
         patterns=(
             r"\bleakage( power| current)?\b",
             r"\bstatic power\b",
@@ -190,6 +217,7 @@ REGISTRY = (
     ),
     Attribute(
         "internal_power", "internal power", True, "power_arc",
+        unit_kind="energy",
         patterns=(
             r"\binternal power\b",
             r"\b(read|write|disabled|active) (mode )?power\b",
@@ -203,10 +231,12 @@ REGISTRY = (
     ),
     Attribute(
         "capacitance", "pin capacitance", True, "pin",
+        unit_kind="capacitance",
         patterns=(r"\bcapacitance\b", r"\bpin cap\b", r"\bcapacitive\b"),
     ),
     Attribute(
         "timing", "timing characteristics", True, "timing_arc",
+        unit_kind="time",
         patterns=(r"\btiming\b",),
     ),
 )

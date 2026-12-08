@@ -45,10 +45,17 @@ class Classification:
     all_macros: bool = False
     sweeps: set = field(default_factory=set)
     conceptual: bool = False
+    # "What is the unit of ...?": answered from the library header,
+    # whatever attributes are named, and never needs a PVT condition.
+    unit_question: bool = False
 
     @property
     def mixed(self):
         return bool(self.static and self.dynamic)
+
+    @property
+    def subjects(self):
+        return [*self.static, *self.dynamic]
 
 
 @dataclass
@@ -93,8 +100,12 @@ class QueryPlanner:
         attributes = detect_attributes(question)
 
         result = Classification(
-            static=[a for a in attributes if not a.pvt_dependent],
+            static=[
+                a for a in attributes
+                if not a.pvt_dependent and a.key != "units"
+            ],
             dynamic=[a for a in attributes if a.pvt_dependent],
+            unit_question=any(a.key == "units" for a in attributes),
             sizes=detect_sizes(question),
             all_macros=mentions_all_macros(question),
             sweeps=detect_sweeps(question),

@@ -25,12 +25,14 @@ from numerical_lookup import NumericalLookup
 from query_parser import SRAMQuery, SearchFilters
 from query_planner import QueryPlanner
 from rag_chain import LibertyRAG
+from liberty_units import LibertyUnits
 from static_attributes import StaticStore, read_rows
 
 BASE_DIR = Path(__file__).resolve().parent
 
 LOOKUP = NumericalLookup()
 STORE = StaticStore.load()
+UNITS = LibertyUnits.load()
 
 
 # ----------------------------------------------------------------------
@@ -134,6 +136,7 @@ def make_rag(store=STORE):
     rag.retriever = StubRetriever()
     rag.chain = StubChain()
     rag.planner = QueryPlanner(store)
+    rag.units = UNITS
 
     return rag
 
@@ -427,7 +430,7 @@ class DynamicAttributeTests(unittest.TestCase):
         self.assertEqual(result["status"], "success")
         self.assertEqual(rag.retriever.calls[0]["k"], 5)
         self.assertEqual(rag.chain.calls, 1)
-        self.assertEqual(result["answer"], "LLM ANSWER")
+        self.assertTrue(result["answer"].startswith("LLM ANSWER"))
 
     def test_conceptual_question_about_a_dynamic_attribute_is_not_blocked(self):
 
@@ -478,7 +481,7 @@ class MixedQueryTests(unittest.TestCase):
         self.assertEqual(result["status"], "success")
         self.assertTrue(result["answer"].startswith("**64×8"))
         self.assertIn("100,571.56", result["answer"])
-        self.assertTrue(result["answer"].endswith("LLM ANSWER"))
+        self.assertIn("LLM ANSWER", result["answer"])
 
         # The timing chunks must not be hidden by the static label.
         sent = rag.retriever.calls[0]["parsed"].filters
@@ -756,6 +759,101 @@ class PreservationTests(unittest.TestCase):
              if c["metadata"].get("sram_words") == 128},
         )
         self.assertIn("[S1–S15]", result["answer"])
+
+
+# ----------------------------------------------------------------------
+# Units: inherited from the library header, never assumed by the LLM
+# ----------------------------------------------------------------------
+
+class UnitTests(unittest.TestCase):
+
+    def test_header_units_are_uniform_across_all_libraries(self):
+
+        self.assertEqual(len(UNITS.libraries), 60)
+        common, disagreements = UNITS.common_header()
+        self.assertEqual(
+            common,
+            {"time": "ns", "voltage": "V", "current": "mA",
+             "leakage_power": "mW", "capacitance": "pF"},
+        )
+        self.assertEqual(disagreements, {})
+
+    def test_area_has_a_verified_unit_and_a_source(self):
+
+        _, result = ask("What is the area of the 128x8 SRAM?")
+        answer = result["answer"]
+
+        self.assertIn("116,118.52 µm²", answer)
+        self.assertIn("Area unit:", answer)
+        self.assertIn("gf180mcu_fd_ip_sram", answer)       # spec link
+        self.assertNotIn("does not state an area unit", answer)
+        self.assertIn("[S1–S15]", answer)
+
+    def test_area_comparison_carries_the_unit(self):
+
+        _, result = ask("Compare the areas of the 64x8 and 512x8 SRAM")
+
+        self.assertIn("100,571.56 µm²", result["answer"])
+        self.assertIn("209,400.28 µm²", result["answer"])
+
+    def test_area_matches_vendor_spec_for_all_macros(self):
+
+        for key in STORE.keys():
+            self.assertEqual(UNITS.area_unit(key), "µm²", key)
+
+    def test_unit_questions_need_no_pvt_and_no_llm(self):
+
+        cases = {
+            "What is the unit of area?": "µm²",
+            "What is the unit of leakage power?": "mW",
+            "In what units is the setup time of CEN reported?": "ns",
+            "What is the unit of internal power?": "pJ",
+            "What is the unit of pin capacitance?": "pF",
+        }
+
+        for question, unit in cases.items():
+            rag, result = ask(question)
+            self.assertEqual(result["status"], "success", question)
+            self.assertIn(unit, result["answer"], question)
+            self.assertNotIn("Please specify", result["answer"], question)
+            self.assertEqual(rag.parser.calls, 0, question)
+            self.assertEqual(rag.chain.calls, 0, question)
+
+    def test_internal_power_unit_is_marked_as_derived(self):
+
+        _, result = ask("What is the unit of internal power?")
+        self.assertIn("derived", result["answer"])
+
+    def test_library_units_summary(self):
+
+        _, result = ask("What units does the 128x8 library use?")
+
+        for unit in ("ns", "V", "mA", "mW", "pF", "pJ", "µm²"):
+            self.assertIn(unit, result["answer"])
+
+    def test_unit_attribute_detection(self):
+
+        planner = QueryPlanner(STORE)
+
+        self.assertTrue(planner.classify("What is the unit of area?").unit_question)
+        self.assertFalse(planner.classify("What is the area of 128x8?").unit_question)
+
+    def test_dynamic_answers_get_a_unit_footer_with_citations(self):
+
+        parsed = query(
+            sram_words=128, sram_bits_per_word=8, chunk_type="timing_arc",
+            process_corner="TT", temperature_c=25, voltage_v=1.8,
+        )
+        rag, result = ask("What is the setup time of CEN for 128x8 at TT 25C 1.8V?", parsed)
+
+        self.assertEqual(result["status"], "success")
+        self.assertIn("Units:", result["answer"])
+        self.assertIn("ns", result["answer"])
+        self.assertRegex(result["answer"], r"\[S\d+")
+
+    def test_chunks_were_not_regenerated(self):
+
+        self.assertEqual(sum(1 for _ in open(BASE_DIR / "rag_json" / "all_chunks.jsonl", encoding="utf-8")), 1380)
 
 
 if __name__ == "__main__":

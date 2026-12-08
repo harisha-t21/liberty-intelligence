@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "generated_from": "all_chunks.jsonl",
+  "libraries": {
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_125C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ff_n40C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_125C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__ss_n40C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_1v80.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_3v30.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram128x8m8wm1__tt_025C_5v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_125C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ff_n40C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_125C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__ss_n40C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_1v80.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_3v30.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram256x8m8wm1__tt_025C_5v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_125C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ff_n40C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_125C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__ss_n40C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_1v80.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram512x8m8wm1__tt_025C_5v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_125C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_1v98.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_3v60.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ff_n40C_5v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_125C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_1v62.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_3v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__ss_n40C_4v50.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_1v80.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_3v30.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    },
+    "gf180mcu_fd_ip_sram__sram64x8m8wm1__tt_025C_5v00.lib": {
+      "time": "ns",
+      "voltage": "V",
+      "current": "mA",
+      "leakage_power": "mW",
+      "capacitance": "pf"
+    }
+  },
+  "area": {
+    "declared_in_lib": false,
+    "liberty_manual_ref": "Liberty Reference Manual, Version R-2020.09, cell group, 'area Simple Attribute'",
+    "liberty_manual_note": "No units are explicitly given for the value, but you should use the same unit for the area of all cells in a library. Typical area units include gate equivalents, square microns, and transistors.",
+    "vendor_spec": "GF180MCU SRAM IP, specs/6_Physical_Dimensions.csv (Width(um), Height(um), Area(um^2))",
+    "macros": {
+      "64x8": {
+        "unit": "µm²",
+        "verified": true,
+        "basis": "vendor_spec",
+        "lib_area": 100571.5568,
+        "lib_area_exact": true,
+        "spec_area_um2": 100571.5568,
+        "width_um": 431.86,
+        "height_um": 232.88,
+        "spec_file": "cells/gf180mcu_fd_ip_sram__sram64x8m8wm1/specs/6_Physical_Dimensions.csv",
+        "spec_url": "https://foss-eda-tools.googlesource.com/globalfoundries-pdk/ip/gf180mcu_fd_ip_sram/+/894afa53abe42b2cad8ce9460dc7b4c0ec43fc44/cells/gf180mcu_fd_ip_sram__sram64x8m8wm1/specs/6_Physical_Dimensions.csv"
+      },
+      "128x8": {
+        "unit": "µm²",
+        "verified": true,
+        "basis": "vendor_spec",
+        "lib_area": 116118.5168,
+        "lib_area_exact": true,
+        "spec_area_um2": 116118.5168,
+        "width_um": 431.86,
+        "height_um": 268.88,
+        "spec_file": "cells/gf180mcu_fd_ip_sram__sram128x8m8wm1/specs/6_Physical_Dimensions.csv",
+        "spec_url": "https://foss-eda-tools.googlesource.com/globalfoundries-pdk/ip/gf180mcu_fd_ip_sram/+/894afa53abe42b2cad8ce9460dc7b4c0ec43fc44/cells/gf180mcu_fd_ip_sram__sram128x8m8wm1/specs/6_Physical_Dimensions.csv"
+      },
+      "256x8": {
+        "unit": "µm²",
+        "verified": true,
+        "basis": "vendor_spec",
+        "lib_area": 147212.4368,
+        "lib_area_exact": true,
+        "spec_area_um2": 147212.4368,
+        "width_um": 431.86,
+        "height_um": 340.88,
+        "spec_file": "cells/gf180mcu_fd_ip_sram__sram256x8m8wm1/specs/6_Physical_Dimensions.csv",
+        "spec_url": "https://foss-eda-tools.googlesource.com/globalfoundries-pdk/ip/gf180mcu_fd_ip_sram/+/894afa53abe42b2cad8ce9460dc7b4c0ec43fc44/cells/gf180mcu_fd_ip_sram__sram256x8m8wm1/specs/6_Physical_Dimensions.csv"
+      },
+      "512x8": {
+        "unit": "µm²",
+        "verified": true,
+        "basis": "vendor_spec",
+        "lib_area": 209400.2768,
+        "lib_area_exact": true,
+        "spec_area_um2": 209400.2768,
+        "width_um": 431.86,
+        "height_um": 484.88,
+        "spec_file": "cells/gf180mcu_fd_ip_sram__sram512x8m8wm1/specs/6_Physical_Dimensions.csv",
+        "spec_url": "https://foss-eda-tools.googlesource.com/globalfoundries-pdk/ip/gf180mcu_fd_ip_sram/+/894afa53abe42b2cad8ce9460dc7b4c0ec43fc44/cells/gf180mcu_fd_ip_sram__sram512x8m8wm1/specs/6_Physical_Dimensions.csv"
+      }
+    }
+  },
+  "internal_power": {
+    "liberty_manual_ref": "Liberty Reference Manual, Version R-2020.09, pin group, 'power Group' / 'rise_power Group'",
+    "liberty_manual_note": "Floating-point numbers that identify the amount of energy per transition, either rise or fall, the cell consumes internally."
+  }
+}
